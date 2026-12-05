@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "external",
+  "version": "${version}",
+  "name": "EXTERNAL",
+  "description": "EXTERNAL 2.1 client-side project",
+  "authors": ["EXTERNAL Team"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.external.client.ExternalClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
